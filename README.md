@@ -126,19 +126,76 @@ The training 5th-percentile age cutoff was 20.0. On test, `Age < 20` reviewed 39
 - The 5% threshold is a capacity rule, not a calibrated probability.
 - The model is a baseline. A real system needs cost-sensitive thresholds, expected loss, fairness checks, and human-review feedback.
 
-## Reproduce
+## How to run
+
+### 1. Requirements
+
+- Windows PowerShell
+- Python 3.10 or newer
+- Python packages: `pandas`, `numpy`, and `scikit-learn`
+
+Check Python:
+
+```powershell
+python --version
+```
+
+Install the required packages:
+
+```powershell
+python -m pip install pandas numpy scikit-learn
+```
+
+### 2. Open the project folder
 
 ```powershell
 cd D:\rooman\major_project\risk_scoring_merchant_fraud
+```
+
+The project folder must contain:
+
+```text
+risk_scoring.py
+README.md
+data\
+results\
+assets\
+```
+
+The `data` folder must contain the input files:
+
+```text
+train_merchant.csv
+train_order.csv
+train_label.csv
+```
+
+### 3. Run the analysis
+
+```powershell
 python .\risk_scoring.py
 ```
 
-The script creates:
+The script:
 
-- `results/profile.json`
-- `results/metrics.json`
-- `results/test_predictions.csv`
-- `data/sample_data.csv`
+- Loads the three input CSV files from `data\`
+- Creates an 80/20 stratified train/test split
+- Trains the application-time logistic regression model
+- Trains the behavior/leakage comparison model
+- Applies the exact top-5% review threshold
+- Tests the `Age < 20` hand rule
+- Prints the metrics and profile to the terminal
+
+### 4. Generated output files
+
+The script creates or updates:
+
+- `data/sample_data.csv` — balanced 10,050-row inspection sample
+- `results/profile.json` — dataset profile
+- `results/metrics.json` — model, threshold, and hand-rule metrics
+- `results/test_predictions.csv` — internal test predictions and review flags
+
+The current script uses an internal 80/20 train/test split from the training CSV files. It does not use `test_merchant.csv`, `test_order.csv`, or `test.csv` because the external test files do not contain fraud labels.
 
 To force a clean rerun and get newly generated output files, delete the generated outputs first:
 
