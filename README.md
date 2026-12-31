@@ -1,5 +1,11 @@
 # Merchant fraud risk scoring
 
+<p align="center">
+  <a href="https://www.cashfree.com/hp">
+    <img src="./assets/cashfree-logo-dark.svg" alt="Cashfree" width="220">
+  </a>
+</p>
+
 This project was completed for the **Cashfree risk-scoring take-home assignment**. It follows the assignment's merchant-onboarding risk-scoring workflow using a public merchant-fraud dataset as a stand-in.
 
 ## Dataset
