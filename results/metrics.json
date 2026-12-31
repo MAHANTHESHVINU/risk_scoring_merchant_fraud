@@ -1,0 +1,41 @@
+{
+  "application_time_model": {
+    "review_count": 542,
+    "review_rate": 0.049986166190168775,
+    "bad_caught": 268,
+    "bad_total": 1005,
+    "recall": 0.26666666666666666,
+    "precision": 0.4944649446494465,
+    "good_dragged": 274,
+    "roc_auc": 0.7242413162890569,
+    "pr_auc": 0.3262188037894009,
+    "score_threshold": 0.7658008741362701
+  },
+  "behavior_model_with_order_leakage": {
+    "review_count": 542,
+    "review_rate": 0.049986166190168775,
+    "bad_caught": 52,
+    "bad_total": 1005,
+    "recall": 0.051741293532338306,
+    "precision": 0.0959409594095941,
+    "good_dragged": 490,
+    "roc_auc": 0.5290733767632664,
+    "pr_auc": 0.10118910971486975,
+    "score_threshold": 0.5833929415137813
+  },
+  "age_rule": {
+    "review_count": 399,
+    "review_rate": 0.036797934151065206,
+    "bad_caught": 37,
+    "bad_total": 1005,
+    "recall": 0.03681592039800995,
+    "precision": 0.09273182957393483,
+    "good_dragged": 362,
+    "age_cutoff": 20.0
+  },
+  "test_rows": 10843,
+  "test_bad": 1005,
+  "test_good": 9838,
+  "random_seed": 42,
+  "review_rate_target": 0.05
+}

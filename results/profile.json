@@ -1,0 +1,12 @@
+{
+  "rows": 54213,
+  "bad_count": 5025,
+  "good_count": 49188,
+  "bad_rate": 0.09268994521609208,
+  "missing_cells": 0,
+  "duplicate_rows": 0,
+  "order_rows": 54213,
+  "order_merchant_unique": 54213,
+  "registration_date_min": "2018-01-01 00:00:00",
+  "registration_date_max": "2018-08-18 04:40:00"
+}
