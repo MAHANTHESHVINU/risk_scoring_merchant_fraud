@@ -128,11 +128,30 @@ The training 5th-percentile age cutoff was 20.0. On test, `Age < 20` reviewed 39
 
 ## How to run
 
-### 1. Requirements
+### 1. Download the project
+
+#### Option A: Clone with Git
+
+```powershell
+git clone https://github.com/MAHANTHESHVINU/risk_scoring_merchant_fraud.git
+cd risk_scoring_merchant_fraud
+```
+
+#### Option B: Download ZIP
+
+1. Open https://github.com/MAHANTHESHVINU/risk_scoring_merchant_fraud
+2. Click **Code**
+3. Click **Download ZIP**
+4. Extract the ZIP
+5. Open PowerShell inside the extracted `risk_scoring_merchant_fraud` folder
+
+### 2. Requirements
 
 - Windows PowerShell
 - Python 3.10 or newer
 - Python packages: `pandas`, `numpy`, and `scikit-learn`
+
+Install Python from https://www.python.org/downloads/ and enable **Add Python to PATH** during installation.
 
 Check Python:
 
@@ -146,11 +165,13 @@ Install the required packages:
 python -m pip install pandas numpy scikit-learn
 ```
 
-### 2. Open the project folder
+### 3. Open the project folder
 
 ```powershell
-cd D:\rooman\major_project\risk_scoring_merchant_fraud
+cd C:\path\to\risk_scoring_merchant_fraud
 ```
+
+Replace `C:\path\to\` with the actual location where the repository was cloned or extracted.
 
 The project folder must contain:
 
@@ -170,7 +191,7 @@ train_order.csv
 train_label.csv
 ```
 
-### 3. Run the analysis
+### 4. Run the analysis
 
 ```powershell
 python .\risk_scoring.py
@@ -186,7 +207,7 @@ The script:
 - Tests the `Age < 20` hand rule
 - Prints the metrics and profile to the terminal
 
-### 4. Generated output files
+### 5. Generated output files
 
 The script creates or updates:
 
@@ -197,26 +218,25 @@ The script creates or updates:
 
 The current script uses an internal 80/20 train/test split from the training CSV files. It does not use `test_merchant.csv`, `test_order.csv`, or `test.csv` because the external test files do not contain fraud labels.
 
-To force a clean rerun and get newly generated output files, delete the generated outputs first:
+To force a clean rerun and get newly generated output files, open PowerShell inside the project folder and delete the generated outputs:
 
 ```powershell
-Remove-Item -LiteralPath D:\rooman\major_project\risk_scoring_merchant_fraud\data\sample_data.csv -Force
-Remove-Item -LiteralPath D:\rooman\major_project\risk_scoring_merchant_fraud\results\profile.json -Force
-Remove-Item -LiteralPath D:\rooman\major_project\risk_scoring_merchant_fraud\results\metrics.json -Force
-Remove-Item -LiteralPath D:\rooman\major_project\risk_scoring_merchant_fraud\results\test_predictions.csv -Force
+Remove-Item -LiteralPath .\data\sample_data.csv -Force
+Remove-Item -LiteralPath .\results\profile.json -Force
+Remove-Item -LiteralPath .\results\metrics.json -Force
+Remove-Item -LiteralPath .\results\test_predictions.csv -Force
 ```
 
 Alternatively, delete the entire `results` folder:
 
 ```powershell
-Remove-Item -LiteralPath D:\rooman\major_project\risk_scoring_merchant_fraud\results -Recurse -Force
+Remove-Item -LiteralPath .\results -Recurse -Force
 ```
 
 Then delete `data/sample_data.csv` separately and rerun:
 
 ```powershell
-Remove-Item -LiteralPath D:\rooman\major_project\risk_scoring_merchant_fraud\data\sample_data.csv -Force
-cd D:\rooman\major_project\risk_scoring_merchant_fraud
+Remove-Item -LiteralPath .\data\sample_data.csv -Force
 python .\risk_scoring.py
 ```
 
