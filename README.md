@@ -1,5 +1,7 @@
 # Merchant fraud risk scoring
 
+This project was completed for the **Cashfree risk-scoring take-home assignment**. It follows the assignment's merchant-onboarding risk-scoring workflow using a public merchant-fraud dataset as a stand-in.
+
 ## Dataset
 
 I used the public **Fraud Detection in E-Commerce Company** merchant-fraud dataset from the GitHub project linked below. The dataset has 54,213 merchants, 54,213 labels, and 54,213 order rows. The target is `Fraudster`: 1 means the merchant is a fraudster and 0 means it is not.
