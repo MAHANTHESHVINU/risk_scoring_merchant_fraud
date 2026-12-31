@@ -10,7 +10,7 @@ This project was completed for the **Cashfree risk-scoring take-home assignment*
 
 ## Dataset
 
-I used the public **Fraud Detection in E-Commerce Company** merchant-fraud dataset from the GitHub project linked below. The dataset has 54,213 merchants, 54,213 labels, and 54,213 order rows. The target is `Fraudster`: 1 means the merchant is a fraudster and 0 means it is not.
+I used the public [Fraud Detection in E-Commerce Company](https://github.com/SumanthLazarus/Fraud-Detection-in-Ecommerce-Company-Complete-Project) merchant-fraud dataset. The dataset has 54,213 merchants, 54,213 labels, and 54,213 order rows. The target is `Fraudster`: 1 means the merchant is a fraudster and 0 means it is not.
 
 This is a much closer stand-in for merchant onboarding than the credit-card transaction dataset because each row is a merchant and the target is merchant fraudulency. It is still not a real payment-gateway onboarding dataset. The source project describes a fictional e-commerce company and does not provide a documented real-world provenance for the labels.
 
@@ -252,5 +252,5 @@ The script needs those three files to run. The external test files `test_merchan
 
 ## Source
 
-- GitHub project: https://github.com/SumanthLazarus/Fraud-Detection-in-Ecommerce-Company-Complete-Project
+- GitHub project repository: https://github.com/SumanthLazarus/Fraud-Detection-in-Ecommerce-Company-Complete-Project
 - Dataset README: https://raw.githubusercontent.com/SumanthLazarus/Fraud-Detection-in-Ecommerce-Company-Complete-Project/master/README.md
